@@ -1,0 +1,58 @@
+controllers:
+  main:
+    type: deployment
+    containers:
+      dispatcharr:
+        image:
+          repository: ghcr.io/dispatcharr/dispatcharr
+          tag: 0.34.1
+          pullPolicy: IfNotPresent
+        env:
+          - name: DISPATCHARR_ENV
+            value: aio
+          - name: redis
+            value: localhost
+          - name: CELERY_BROKER_URL
+            value: redis://localhost:6379/0
+          - name: DISPATCHARR_LOG_LEVEL
+            value: info
+        ports:
+          - name: http
+            containerPort: 9191
+            protocol: TCP
+service:
+  main:
+    controller: main
+    ports:
+      http:
+        port: 9191
+
+route:
+  main:
+    enabled: true
+    kind: HTTPRoute
+    parentRefs:
+      - kind: Gateway
+        name: gateway-internal-eg
+        namespace: gateway-envoy
+    hostnames:
+      - "iptv.raymol.com"
+    rules:
+      - matches:
+          - path:
+              type: PathPrefix
+              value: /
+        backendRefs:
+          - identifier: main
+            port: http
+        timeouts:
+          request: 0s
+          backendRequest: 0s
+
+persistence:
+  data:
+    existingClaim: dispatcharr-data
+    advancedMounts:
+      main:
+        dispatcharr:
+          - path: /data
