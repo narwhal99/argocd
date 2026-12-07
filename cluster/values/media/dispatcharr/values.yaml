@@ -56,11 +56,11 @@ persistence:
       main:
         dispatcharr:
           - path: /data
-  # torrent:
-  #   type: nfs
-  #   server: 10.20.0.21
-  #   path: /mnt/tank/torrent/downloads/dispatcharr
-  #   advancedMounts:
-  #     main: 
-  #       dispatcharr:
-  #         - path: /data/recordings
+  torrent:
+    type: nfs
+    server: 10.20.0.21
+    path: /mnt/tank/torrent/recordings/
+    advancedMounts:
+      main: 
+        dispatcharr:
+          - path: /data/recordings
