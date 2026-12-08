@@ -54,8 +54,8 @@ route:
           - identifier: main
             port: http
         timeouts:
-          request: 120s
-          backendRequest: 120s
+          request: 0s
+          backendRequest: 0s
   external:
     enabled: true
     kind: HTTPRoute

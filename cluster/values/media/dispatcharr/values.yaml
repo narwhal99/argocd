@@ -7,6 +7,13 @@ controllers:
           repository: ghcr.io/dispatcharr/dispatcharr
           tag: 0.34.1
           pullPolicy: IfNotPresent
+        resources:
+          limits:
+            cpu: 2
+            memory: 4Gi
+          requests:
+            cpu: 1
+            memory: 2Gi
         env:
           - name: DISPATCHARR_ENV
             value: aio

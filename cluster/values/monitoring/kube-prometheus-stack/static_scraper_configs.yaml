@@ -31,6 +31,7 @@ prometheus:
             - raspi.raymol.com.:9100
             - pve01.raymol.com.:9100
             - oci01.raymol.com.:9100
+            - ppi.raymol.com.:9100
             # - lb.raymol.com.:9100
             # - vmeproxy.raymol.com.:9100
             # - vmdocker02.raymol.com.:9100
