@@ -33,14 +33,14 @@ controllers:
       esphome:
         image:
           repository: esphome/esphome
-          tag: 2026.11.2
+          tag: 2026.11.3
         env:
           - name: build_path
             value: "/build"
       homeassistant:
         image:
           repository: homeassistant/home-assistant
-          tag: 2026.12.1
+          tag: 2026.12.2
           pullPolicy: IfNotPresent
         env:
           - name: DNS_SERVER_DOMAIN
