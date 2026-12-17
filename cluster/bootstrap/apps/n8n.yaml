@@ -10,7 +10,7 @@ spec:
   sources:
   - chart: n8n
     repoURL: ghcr.io/n8n-io/n8n-helm-chart
-    targetRevision: 2.0.0
+    targetRevision: 2.1.0
     helm:
       valueFiles:
       - $repo/cluster/values/apps/n8n/values.yaml
