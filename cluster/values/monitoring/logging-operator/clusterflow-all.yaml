@@ -12,6 +12,10 @@ spec:
         reserve_data: true
         remove_key_name_field: true
   match:
+    - exclude:
+        namespaces:
+          - logging
+          - argocd
     - select: {}
   globalOutputRefs:
     - clusteroutput-loki
