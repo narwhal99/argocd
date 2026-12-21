@@ -35,7 +35,13 @@ controllers:
           repository: esphome/esphome
           tag: 2026.12.2
         env:
-          - name: build_path
+          - name: IDF_TOOLS_PATH
+            value: /build/espressif
+          - name: IDF_PATH
+            value: /build/idf/frameworks/6.1.1
+          - name: CCACHE_DIR
+            value: /build/ccache
+          - name: ESPHOME_BUILD_PATH
             value: "/build"
       homeassistant:
         image:
