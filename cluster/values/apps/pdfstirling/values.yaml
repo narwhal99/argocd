@@ -15,7 +15,7 @@ controllers:
         pdfstirling:
           image:
             repository: stirlingtools/stirling-pdf
-            tag: 3.6.2
+            tag: 3.6.3
             pullPolicy: IfNotPresent
 
 service:
