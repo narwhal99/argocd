@@ -16,7 +16,7 @@ controllers:
       jackett:
         image:
           repository: linuxserver/jackett
-          tag: 0.25.282
+          tag: 0.25.295
           pullPolicy: IfNotPresent
         ports:
           - name: http
