@@ -10,7 +10,7 @@ spec:
   sources:
   - chart: firefly-iii-stack
     repoURL: https://firefly-iii.github.io/kubernetes
-    targetRevision: 0.10.2
+    targetRevision: 0.10.3
     helm:
       valueFiles:
       - $repo/cluster/values/apps/firefly/values.yaml
