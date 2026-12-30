@@ -33,7 +33,7 @@ controllers:
       esphome:
         image:
           repository: esphome/esphome
-          tag: 2026.12.2
+          tag: 2026.12.3
         env:
           - name: IDF_TOOLS_PATH
             value: /build/espressif
@@ -46,7 +46,7 @@ controllers:
       homeassistant:
         image:
           repository: homeassistant/home-assistant
-          tag: 2026.12.3
+          tag: 2026.12.4
           pullPolicy: IfNotPresent
         env:
           - name: DNS_SERVER_DOMAIN
